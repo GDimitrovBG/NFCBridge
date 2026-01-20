@@ -1,0 +1,13 @@
+appId: com.nfcscanbridge.app
+productName: NFC Scan Bridge
+directories:
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+mac:
+  category: public.app-category.utilities
+  target: dmg
+  entitlements: build/entitlements.mac.plist
+  hardenedRuntime: true
+  gatekeeperAssess: false
